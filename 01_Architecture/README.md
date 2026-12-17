@@ -2,7 +2,7 @@
 
 This folder contains the high-level and detailed schematic diagrams (Visio `.vsdx` and `.png`) for the **THOR** testbed[cite: 4].
 
-![THOR Architecture](THOR%20Architecture.jpg)
+![THOR Architecture](THOR%20Architecture.png)
 
 ## Configurations
 
