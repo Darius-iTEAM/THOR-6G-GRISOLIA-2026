@@ -41,7 +41,7 @@ Click any folder below to inspect its dedicated documentation, diagrams, datashe
 ## System Architecture Overview
 
 <p align="center">
-  <img src="01_Architecture/THOR%20Architecture.jpg" alt="THOR-6G-GRISOLIA-2026 System Architecture" width="850"/>
+  <img src="ArchitectureTHOR.png" alt="THOR-6G-GRISOLIA-2026 System Architecture" width="850"/>
 </p>
 
 The testbed supports two primary experimental configurations via optical heterodyning between a **Tunable Laser (Tunable Laser 3)** and a **DML** modulated by a **Vector Signal Generator (VSG)**:
